@@ -56,8 +56,12 @@ These Terms of Service may be updated as the application evolves. Material chang
 For bug reports, security concerns and intellectual property inquiries, contact the developer.
 
 Developer: Ivan "ivanski" Ivanov 
+
 Contact: szivan04@gmail.com
+
 Community: nolagcs.com
+
 Discord: discord.gg/nolagcs
+
 
 All credits go to NolagCS.
