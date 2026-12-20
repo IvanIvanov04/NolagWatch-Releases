@@ -9,6 +9,7 @@ NolagWatch is an experimental application currently undergoing public testing. I
 The application may contain bugs, inaccuracies, security vulnerabilities or unexpected behavior. Features may be modified or discontinued at any time.
 
 2. Ownership and Credits
+
 All credits go to NolagCS.
 
 The NolagCS name, branding, logos and associated intellectual property belong to their respective owners.
