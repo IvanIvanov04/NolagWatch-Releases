@@ -1,16 +1,84 @@
-Last updated — December 20, 2026
+NolagWatch is an independently developed community application
+currently undergoing public testing.
 
-NolagWatch is an independently developed application currently in its testing phase.
+This Privacy Policy explains how information is collected,
+processed, stored and protected while using NolagWatch.
 
-The application may process publicly available Steam profile information, player identifiers, gameplay statistics and session-related data solely to provide its intended functionality.
+## 1. Information We Process
 
-Discord Rich Presence may display application activity and session information in accordance with the user's Discord privacy settings.
+NolagWatch may process the following information:
 
-Personal data is not sold or used for advertising purposes. Data is retained only for as long as necessary to provide the application's functionality.
+- Steam identifiers (SteamID64).
+- Publicly available Steam profile information.
+- Publicly available Steam friend lists.
+- Gameplay statistics and performance data.
+- Server activity and session information.
+- Application activity and technical information.
 
-Third-party services, including Discord and Steam, are governed by their respective privacy policies.
+## 2. Purpose of Data Processing
 
-Users may request access, correction or deletion of their personal data by contacting the developer.
+Information is processed for the following purposes:
 
-Data Controller: Ivan "ivanski" Ivanov
-Contact: szivan04@gmail.com
+- Providing core application functionality.
+- Monitoring server and player activity.
+- Generating statistics and reports.
+- Supporting server administration.
+- Providing Discord Rich Presence integration.
+
+## 3. Discord Integration
+
+NolagWatch may use Discord Rich Presence to display:
+
+- Application activity.
+- Current session information.
+- Elapsed activity time.
+
+Displayed information is subject to Discord's privacy
+settings and applicable policies.
+
+## 4. Data Storage and Protection
+
+Personal information is not sold or used for advertising
+purposes.
+
+Data is retained only for as long as necessary to provide
+the application's intended functionality.
+
+Users are responsible for protecting their personal
+API keys and locally stored information.
+
+## 5. Third-Party Services
+
+NolagWatch may interact with third-party services, including:
+
+- Steam
+- Discord
+- GitHub
+- External statistics providers
+
+Each third-party service operates under its own privacy
+policy and terms of service.
+
+## 6. User Rights
+
+Subject to applicable data protection laws, users and
+affected players may request:
+
+- Access to their personal information.
+- Correction of inaccurate information.
+- Deletion of their personal information.
+- Restriction of data processing.
+- Objection to data processing.
+
+## 7. Changes to This Policy
+
+This Privacy Policy may be updated as the application evolves.
+Any changes will be reflected in the last updated date.
+
+## 8. Contact
+
+For privacy-related inquiries or data removal requests,
+please contact the developer.
+
+**Data Controller:** [Your Name]  
+**Email:** [Your Email]
