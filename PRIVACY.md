@@ -89,7 +89,8 @@ Any changes will be reflected in the last updated date.
 For privacy-related inquiries or data removal requests,
 please contact the developer.
 
-**Data Controller:** Ivan "ivanski" Ivanov
+**Data Controller:** Ivan "ivanski" Ivanov 
+
 **Email:** szivan04@gmail.com
 
 ---
